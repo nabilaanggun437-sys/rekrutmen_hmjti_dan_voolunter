@@ -6,8 +6,8 @@
  * ============================================================================
  */
 const DEFAULT_SUPABASE_CONFIG = {
-  url: 'https://YOUR_PROJECT_ID.supabase.co',
-  anonKey: 'YOUR_SUPABASE_ANON_KEY',
+  url: 'https://moutsozeskkksitotjuy.supabase.co',
+  anonKey: 'sb_publishable_CWp1TtNY7E7gfQcoyvBRyQ_zgbllBhq',
   bucket: 'dokumen-pendaftaran',
 };
 
